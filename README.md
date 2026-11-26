@@ -3,7 +3,7 @@
 Dapat kerja lepas dari HP saja — tanpa laptop, tanpa kantor, tanpa modal besar.
 Repo pendamping video tutorial YouTube channel **Bu Ah**:
 
-> _(tautan YouTube diisi setelah video terbit)_
+> https://youtu.be/VfOvYnLem0M
 
 Video ini membahas: apa itu freelancer, kenapa sekarang momennya (data Survei
 Pemuda Indonesia 2026, KedaiKOPI), lima skill yang bisa dijual dari HP, lima
